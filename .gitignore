@@ -14,3 +14,11 @@ __pycache__/
 *.npz
 *.mp4
 *.log
+
+# Local experiment logs and observation dumps
+/log/
+/observations.json
+
+# Third-party checkouts used by other branches in the same worktree
+/inekf/
+/auv_baseline/SeqTrackv2/
