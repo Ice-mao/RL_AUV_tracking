@@ -1,0 +1,14 @@
+#usda 1.0
+(
+    defaultPrim = "Lights"
+)
+
+# The MHL tank's six DiskLights only. RTX ignores lights inside instance prototypes, so when the tank mesh is
+# instanced, its lights are spawned per env from this file instead (the tank root transform is identity).
+# {OCEANSIM_ASSETS} is a placeholder: sim_eval/isaaclab_tiled_sonar.py writes a copy with the OceanSim asset root
+# (utracker.paths.sim("OceanSim_assets")) filled in and spawns that.
+def Xform "Lights" (
+    prepend references = @{OCEANSIM_ASSETS}/collected_MHL/mhl_scaled.usd@</MHL/Light>
+)
+{
+}

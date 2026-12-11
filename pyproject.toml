@@ -1,0 +1,16 @@
+[project]
+name = "ao-utracker"
+version = "0.1.0"
+description = "AO-UTracker: acoustic-optical active target tracking for underwater vehicles, learned in simulation"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "rsl-rl-lib==5.5.1", "tensordict", "pyyaml", "tensorboard"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["utracker*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
